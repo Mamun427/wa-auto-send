@@ -13,6 +13,7 @@ object AlarmScheduler {
             putExtra("id", item.id)
             putExtra("phone", item.phone)
             putExtra("message", item.message)
+            putExtra("useBusiness", item.useBusiness)
         }
         val pendingIntent = PendingIntent.getBroadcast(
             context,
