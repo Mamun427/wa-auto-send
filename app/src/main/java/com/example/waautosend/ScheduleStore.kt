@@ -8,7 +8,8 @@ data class ScheduledMessage(
     val id: Int,
     val phone: String,
     val message: String,
-    val timeMillis: Long
+    val timeMillis: Long,
+    val useBusiness: Boolean = false // false = regular WhatsApp, true = WhatsApp Business
 )
 
 object ScheduleStore {
@@ -27,7 +28,8 @@ object ScheduleStore {
                     id = o.getInt("id"),
                     phone = o.getString("phone"),
                     message = o.getString("message"),
-                    timeMillis = o.getLong("timeMillis")
+                    timeMillis = o.getLong("timeMillis"),
+                    useBusiness = o.optBoolean("useBusiness", false)
                 )
             )
         }
@@ -54,6 +56,7 @@ object ScheduleStore {
             o.put("phone", item.phone)
             o.put("message", item.message)
             o.put("timeMillis", item.timeMillis)
+            o.put("useBusiness", item.useBusiness)
             arr.put(o)
         }
         val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
