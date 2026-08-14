@@ -21,6 +21,34 @@
         android:minLines="3"
         android:inputType="textMultiLine" />
 
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/choose_whatsapp_app"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/whatsappTypeGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/radioRegularWhatsapp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="@string/regular_whatsapp" />
+
+        <RadioButton
+            android:id="@+id/radioBusinessWhatsapp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/business_whatsapp" />
+
+    </RadioGroup>
+
     <Button
         android:id="@+id/pickDateTimeButton"
         android:layout_width="match_parent"
