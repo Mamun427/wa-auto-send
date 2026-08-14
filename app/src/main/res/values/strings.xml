@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">WA Auto Send</string>
+    <string name="accessibility_not_enabled">Accessibility permission চালু নেই — অটো-সেন্ড কাজ করবে না</string>
+    <string name="enable_accessibility">Accessibility Permission চালু করুন</string>
+    <string name="add_schedule">নতুন মেসেজ শিডিউল করুন</string>
+    <string name="phone_hint">ফোন নম্বর (দেশের কোড সহ, যেমন 8801XXXXXXXXX)</string>
+    <string name="message_hint">মেসেজ লিখুন</string>
+    <string name="pick_date_time">তারিখ ও সময় নির্বাচন করুন</string>
+    <string name="save_schedule">সেভ করুন</string>
+    <string name="accessibility_service_description">এই সার্ভিসটি নির্দিষ্ট সময়ে WhatsApp চ্যাটে Send বাটন চাপার জন্য ব্যবহৃত হয়, শুধুমাত্র আপনার নিজের শিডিউল করা মেসেজের জন্য।</string>
+</resources>
