@@ -7,5 +7,8 @@
     <string name="message_hint">মেসেজ লিখুন</string>
     <string name="pick_date_time">তারিখ ও সময় নির্বাচন করুন</string>
     <string name="save_schedule">সেভ করুন</string>
+    <string name="choose_whatsapp_app">কোন WhatsApp দিয়ে পাঠাবেন</string>
+    <string name="regular_whatsapp">সাধারণ WhatsApp</string>
+    <string name="business_whatsapp">WhatsApp Business</string>
     <string name="accessibility_service_description">এই সার্ভিসটি নির্দিষ্ট সময়ে WhatsApp চ্যাটে Send বাটন চাপার জন্য ব্যবহৃত হয়, শুধুমাত্র আপনার নিজের শিডিউল করা মেসেজের জন্য।</string>
 </resources>
