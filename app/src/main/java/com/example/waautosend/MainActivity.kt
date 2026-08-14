@@ -43,7 +43,10 @@ class MainActivity : AppCompatActivity() {
     private fun refreshList() {
         val items = ScheduleStore.getAll(this).sortedBy { it.timeMillis }
         val fmt = SimpleDateFormat("dd MMM yyyy, hh:mm a", Locale.getDefault())
-        val display = items.map { "${it.phone}\n${it.message.take(40)}\n${fmt.format(it.timeMillis)}" }
+        val display = items.map {
+            val appLabel = if (it.useBusiness) "WhatsApp Business" else "WhatsApp"
+            "${it.phone} ($appLabel)\n${it.message.take(40)}\n${fmt.format(it.timeMillis)}"
+        }
         listView.adapter = ArrayAdapter(this, android.R.layout.simple_list_item_1, display)
 
         // Long-press to delete a schedule
