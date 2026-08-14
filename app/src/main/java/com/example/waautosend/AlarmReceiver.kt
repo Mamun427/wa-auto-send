@@ -10,6 +10,8 @@ class AlarmReceiver : BroadcastReceiver() {
         val phone = intent.getStringExtra("phone") ?: return
         val message = intent.getStringExtra("message") ?: ""
         val id = intent.getIntExtra("id", -1)
+        val useBusiness = intent.getBooleanExtra("useBusiness", false)
+        val targetPackage = if (useBusiness) "com.whatsapp.w4b" else "com.whatsapp"
 
         // Tell the accessibility service what message it should confirm/send
         ScheduleStore.setPendingAutoSend(context, message)
@@ -18,7 +20,7 @@ class AlarmReceiver : BroadcastReceiver() {
         // wa.me deep link works without needing the contact saved as a phone contact.
         val uri = Uri.parse("https://wa.me/$phone?text=${Uri.encode(message)}")
         val waIntent = Intent(Intent.ACTION_VIEW, uri).apply {
-            setPackage("com.whatsapp")
+            setPackage(targetPackage)
             flags = Intent.FLAG_ACTIVITY_NEW_TASK
         }
         try {
